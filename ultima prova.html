@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Sorriso Perfeito | Próteses Odontológicas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Cursor customizado (manipulado via JS) -->
+  <div class="custom-cursor" aria-hidden="true"></div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Clínica <span>Sorriso Perfeito</span></h1>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#precos">Preços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Início -->
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <h2 class="reveal">Cuide do seu sorriso com qualidade e confiança</h2>
+        <p class="reveal delay-1">Soluções modernas em próteses odontológicas — estética, conforto e durabilidade.</p>
+        <a href="#precos" class="btn btn-primary reveal delay-2">Ver Tabela de Preços</a>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="servicos">
+      <div class="container">
+        <h2 class="section-title reveal">Nossos Serviços</h2>
+        <div class="cards">
+          <article class="card reveal delay-0">
+            <h3>Prótese Total</h3>
+            <p>Indicada para quem perdeu todos os dentes. Recupera sorriso e mastigação.</p>
+          </article>
+          <article class="card reveal delay-1">
+            <h3>Prótese Parcial Removível</h3>
+            <p>Substitui dentes ausentes com estrutura removível e confortável.</p>
+          </article>
+          <article class="card reveal delay-2">
+            <h3>Prótese Fixa</h3>
+            <p>Substituição permanente com aparência natural.</p>
+          </article>
+          <article class="card reveal delay-3">
+            <h3>Prótese sobre Implante</h3>
+            <p>Alta estabilidade e conforto para reabilitação total ou parcial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria / Carrossel -->
+    <section id="galeria" class="galeria">
+      <div class="container">
+        <h2 class="section-title reveal">Galeria de Resultados</h2>
+
+        <div class="carousel" aria-roledescription="carousel">
+          <button class="carousel-btn prev" aria-label="Imagem anterior">&#10094;</button>
+
+          <div class="carousel-stage">
+            <ul class="carousel-track">
+              <li class="carousel-slide is-active" aria-hidden="false">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.bSbZbUZVqiq60VgaO-KH1gHaEK?pid=Api&P=0&h=180" alt="Paciente sorrindo após tratamento" />
+              </li>
+              <li class="carousel-slide" aria-hidden="true">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.sK2_OInRUCayJDiXaxpk0gHaEK?pid=Api&P=0&h=180" alt="Prótese dental fixa" />
+              </li>
+              <li class="carousel-slide" aria-hidden="true">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.Zs_6kDceE6Vxq4dM1oL1LAHaF7?pid=Api&P=0&h=180" alt="Equipe odontológica em atendimento" />
+              </li>
+              <li class="carousel-slide" aria-hidden="true">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.PiNaUG25TrBNBntL21T9pwHaEo?pid=Api&P=0&h=180" alt="Antes e depois de reabilitação oral" />
+              </li>
+            </ul>
+          </div>
+
+          <button class="carousel-btn next" aria-label="Próxima imagem">&#10095;</button>
+
+          <div class="carousel-dots" role="tablist" aria-label="Navegação por slides">
+            <button class="dot is-active" aria-label="Slide 1" role="tab"></button>
+            <button class="dot" aria-label="Slide 2" role="tab"></button>
+            <button class="dot" aria-label="Slide 3" role="tab"></button>
+            <button class="dot" aria-label="Slide 4" role="tab"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preços -->
+    <section id="precos" class="precos">
+      <div class="container">
+        <h2 class="section-title reveal">Tabela de Preços</h2>
+        <table class="price-table reveal delay-1" role="table">
+          <thead>
+            <tr>
+              <th>Tipo de Prótese</th>
+              <th>Preço</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Prótese Total (Dentadura)</td><td>R$ 800,00</td></tr>
+            <tr><td>Prótese Parcial Removível</td><td>R$ 600,00</td></tr>
+            <tr><td>Prótese Fixa (Coroa Unitária)</td><td>R$ 1.200,00</td></tr>
+            <tr><td>Prótese sobre Implante</td><td>R$ 2.500,00</td></tr>
+            <tr><td>Placa de Mordida</td><td>R$ 400,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2 class="section-title reveal">Entre em Contato</h2>
+        <p class="reveal delay-1">Agende sua avaliação e descubra qual prótese é ideal para você.</p>
+
+        <form id="form-contato" class="contact-form reveal delay-2" novalidate>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required />
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Enviar</button>
+            <button type="reset" class="btn btn-ghost">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de feedback do formulário -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Fechar modal">&times;</button>
+      <div class="modal-content">
+        <h3 id="modal-title">Mensagem enviada</h3>
+        <p id="modal-message">Obrigado! Recebemos sua mensagem. Entraremos em contato em breve.</p>
+        <div class="modal-actions">
+          <button id="modal-ok" class="btn btn-primary">OK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Clínica Sorriso Perfeito | Todos os direitos reservados.</p>
+      <p>Telefone: (11) 99999-9999 | Email: contato@sorrisoperfeito.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
